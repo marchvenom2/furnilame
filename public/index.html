@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop thoughtfully designed furniture and home accessories for comfortable, practical living. Explore furniture, lighting and decor from Furnilame.">
+  <meta name="theme-color" content="#f7f4ef">
+  <title>Furnilame | Furniture & Home Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#24231f;--muted:#6e6a62;--cream:#f7f4ef;--paper:#fffefa;--line:#e8e2d8;--green:#405b4b;--green2:#2e4638;--sand:#e9dfd0;--gold:#b58b54;--shadow:0 14px 40px rgba(44,37,27,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.6}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .topline{background:var(--green2);color:#fff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.08em}
+    header{background:rgba(255,254,250,.96);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-family:"Playfair Display",serif;font-size:30px;font-weight:700;letter-spacing:-1px}.logo span{color:var(--gold)}.navlinks{display:flex;gap:30px;font-size:13px;color:#514e47}.navlinks a:hover{color:var(--gold)}.navright{display:flex;align-items:center;gap:18px}.iconbtn{border:0;background:transparent;color:var(--ink);font-size:13px;padding:8px}.cartcount{background:var(--green);color:white;border-radius:30px;padding:2px 8px;margin-left:4px;font-size:11px}.menu{display:none}
+    .hero{background:var(--cream);padding:34px 0 50px}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center;min-height:500px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.hero h1{font:600 clamp(42px,5.3vw,68px)/1.08 "Playfair Display",serif;letter-spacing:-1.5px;margin:18px 0}.hero p{max-width:470px;color:var(--muted);font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:3px;border:1px solid var(--green);background:var(--green);color:#fff;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:.2s}.btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--green)}.btn.secondary:hover{background:#e9eee9}.hero-photo{height:470px;overflow:hidden;border-radius:3px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover}.photo-label{position:absolute;bottom:20px;left:20px;background:rgba(255,254,250,.94);padding:13px 18px;font:500 17px "Playfair Display",serif}
+    .benefits{border-bottom:1px solid var(--line);background:#fff}.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:22px 0}.benefit{display:flex;align-items:center;justify-content:center;gap:11px;font-size:12px;color:#555149}.benefit b{display:block;color:var(--ink);font-size:12px}.benefit small{color:var(--muted);font-size:11px}.benefit .symbol{font-size:22px;color:var(--gold)}
+    section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font:600 clamp(30px,4vw,43px)/1.2 "Playfair Display",serif;margin:9px 0}.section-head p{color:var(--muted);font-size:14px;margin:0 auto;max-width:560px}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{height:330px;position:relative;overflow:hidden;background:var(--sand)}.category img{height:100%;width:100%;object-fit:cover;transition:transform .5s}.category:hover img{transform:scale(1.04)}.category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.55))}.cat-title{position:absolute;z-index:1;bottom:22px;left:24px;color:white;font:500 27px "Playfair Display",serif}.cat-title small{display:block;font:600 10px "DM Sans";letter-spacing:.15em;text-transform:uppercase;margin-bottom:4px}
+    .products-section{background:#faf8f4}.product-tools{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}.search{width:min(300px,100%);border:1px solid var(--line);background:white;padding:11px 13px;outline:none}.search:focus{border-color:var(--green)}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;padding:8px 13px;font-size:11px;color:#514e47}.filter.active,.filter:hover{background:var(--green);border-color:var(--green);color:white}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:#fff;border:1px solid #eee9e1;position:relative}.product-image{height:245px;overflow:hidden;background:#eee9e1;position:relative}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.product:hover .product-image img{transform:scale(1.04)}.tag{position:absolute;top:12px;left:12px;background:#fff;padding:5px 8px;font-size:9px;letter-spacing:.08em;text-transform:uppercase}.product-info{padding:16px}.product-info h3{font:500 18px "Playfair Display",serif;margin:0 0 5px}.product-info p{font-size:11px;color:var(--muted);margin:0 0 12px}.price{font-size:14px;font-weight:700}.product-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:14px}.add{border:1px solid var(--green);background:white;color:var(--green);padding:8px 10px;font-size:10px;font-weight:700;text-transform:uppercase}.add:hover{background:var(--green);color:white}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.story-img{height:440px}.story-img img{width:100%;height:100%;object-fit:cover}.story-copy h2{font:600 42px/1.15 "Playfair Display",serif;margin:12px 0}.story-copy p{color:var(--muted);font-size:14px}.story-points{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:24px 0}.point{border-top:1px solid var(--line);padding-top:12px;font-size:12px}.point b{display:block;font-size:13px;margin-bottom:3px}
+    .banner{background:var(--green2);color:white;padding:55px 25px;text-align:center}.banner h2{font:600 38px "Playfair Display",serif;margin:0 0 10px}.banner p{color:#d8dfd9;margin:0 auto 22px;max-width:570px;font-size:14px}.banner .btn{background:white;color:var(--green2);border-color:white}
+    .faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{cursor:pointer;font-weight:600;font-size:14px}.faq details p{font-size:13px;color:var(--muted);margin-bottom:0}
+    footer{background:#242923;color:#f5f2eb;padding:55px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:35px}.footer-brand p{color:#c2c5bd;font-size:12px;max-width:280px}.footer-col h4{font-size:11px;letter-spacing:.13em;text-transform:uppercase;margin:0 0 16px}.footer-col a,.footer-col p{display:block;color:#c2c5bd;font-size:12px;margin:9px 0}.footer-col a:hover{color:white}.footer-bottom{border-top:1px solid #454a43;margin-top:35px;padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#b8bdb5;font-size:11px;flex-wrap:wrap}
+    .cart-drawer{position:fixed;inset:0;z-index:100;display:none}.cart-drawer.open{display:block}.cart-shade{position:absolute;inset:0;background:rgba(0,0,0,.42)}.cart-panel{position:absolute;right:0;top:0;height:100%;width:min(420px,100%);background:white;padding:25px;overflow:auto;box-shadow:var(--shadow)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.cart-head h2{font:500 25px "Playfair Display",serif;margin:0}.cart-close{border:0;background:none;font-size:25px}.cart-items{padding:15px 0}.cart-item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;font-size:13px}.cart-total{display:flex;justify-content:space-between;font-weight:700;padding:18px 0;border-top:1px solid var(--line)}.cart-note{font-size:11px;color:var(--muted);line-height:1.5}.notice{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#242923;color:white;padding:12px 18px;font-size:12px;z-index:200;display:none;max-width:90%;text-align:center}
+    @media(max-width:900px){.hero-grid{gap:25px}.product-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:15px}.hero-photo{height:400px}}
+    @media(max-width:650px){.wrap{width:min(100% - 28px,1180px)}.topline{font-size:10px}.nav{height:66px}.logo{font-size:26px}.navlinks{display:none}.menu{display:inline-block}.hero{padding:20px 0 35px}.hero-grid{grid-template-columns:1fr;gap:24px}.hero h1{font-size:43px}.hero-photo{height:310px}.benefit-grid{grid-template-columns:repeat(2,1fr);gap:16px 8px}.benefit{justify-content:flex-start}.benefit .symbol{font-size:19px}section{padding:55px 0}.categories{grid-template-columns:1fr;gap:13px}.category{height:260px}.product-tools{align-items:flex-start;flex-direction:column}.product-grid{gap:11px}.product-image{height:175px}.product-info{padding:11px}.product-info h3{font-size:16px}.product-info p{font-size:10px}.product-bottom{align-items:flex-start;gap:6px;flex-direction:column}.story{grid-template-columns:1fr;gap:25px}.story-img{height:300px}.story-copy h2{font-size:35px}.banner h2{font-size:30px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column}.actions .btn{flex:1}}
+  </style>
+</head>
+<body>
+  <div class="topline">THOUGHTFUL DESIGN FOR EVERYDAY LIVING · WELCOME TO FURNILAME</div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#" aria-label="Furnilame home">furni<span>lame</span>.</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#faq">FAQs</a>
+      </nav>
+      <div class="navright">
+        <a class="iconbtn" href="#shop">Explore</a>
+        <button class="iconbtn" onclick="openCart()" aria-label="Open shopping cart">Bag <span class="cartcount" id="cart-count">0</span></button>
+        <a class="iconbtn menu" href="#shop">Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Comfort meets considered design</div>
+          <h1>Make room for a life well lived.</h1>
+          <p>Discover furniture and home accents designed to bring warmth, function and timeless character to the spaces you call home.</p>
+          <div class="actions"><a class="btn" href="#shop">Shop the collection</a><a class="btn secondary" href="#story">Discover Furnilame</a></div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Warm, naturally styled modern living room">
+          <div class="photo-label">Spaces that feel like home.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="benefits"><div class="wrap benefit-grid">
+      <div class="benefit"><span class="symbol">✧</span><div><b>Thoughtful selection</b><small>Practical, considered pieces</small></div></div>
+      <div class="benefit"><span class="symbol">⌂</span><div><b>Made for living</b><small>Comfort for everyday spaces</small></div></div>
+      <div class="benefit"><span class="symbol">◇</span><div><b>Clear product details</b><small>Know what you are choosing</small></div></div>
+      <div class="benefit"><span class="symbol">♡</span><div><b>Here to help</b><small>Contact our team with questions</small></div></div>
+    </div></div>
+
+    <section id="collections">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Find your style</div><h2>Explore our collections</h2><p>Start with the room you want to refresh. Browse a few considered categories for a more comfortable home.</p></div>
+        <div class="categories">
+          <a class="category" href="#shop" onclick="setFilter('Furniture')"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85" alt="Contemporary sofa in a living room"><span class="cat-title"><small>Relax and gather</small>Living room</span></a>
+          <a class="category" href="#shop" onclick="setFilter('Lighting')"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" alt="Warm pendant lighting"><span class="cat-title"><small>Set the mood</small>Lighting</span></a>
+          <a class="category" href="#shop" onclick="setFilter('Decor')"><img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=900&q=85" alt="Minimal home decor and furniture"><span class="cat-title"><small>Finishing touches</small>Home accents</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="shop">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">The edit</div><h2>Shop selected pieces</h2><p>Explore sample products below. Replace product names, photographs, prices, stock information and descriptions with your actual catalogue before publishing.</p></div>
+        <div class="product-tools">
+          <div class="filters" aria-label="Filter products">
+            <button class="filter active" onclick="setFilter('All')">All items</button>
+            <button class="filter" onclick="setFilter('Furniture')">Furniture</button>
+            <button class="filter" onclick="setFilter('Lighting')">Lighting</button>
+            <button class="filter" onclick="setFilter('Decor')">Decor</button>
+          </div>
+          <input class="search" id="product-search" type="search" placeholder="Search the collection..." aria-label="Search products" oninput="renderProducts()">
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="wrap story">
+        <div class="story-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Bright, welcoming home interior with natural materials"></div>
+        <div class="story-copy">
+          <div class="eyebrow">A little about us</div>
+          <h2>Good spaces are made for real life.</h2>
+          <p>At Furnilame, our goal is to make it easier to find pieces that feel right in your home. We value useful design, clear information and a straightforward shopping experience.</p>
+          <p>From choosing a piece to understanding delivery and care, we want you to have the details you need to make a confident decision.</p>
+          <div class="story-points">
+            <div class="point"><b>Useful by design</b>Pieces selected with everyday living in mind.</div>
+            <div class="point"><b>Details that matter</b>Product information to help you compare.</div>
+          </div>
+          <a class="btn" href="#shop">Browse products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="eyebrow" style="color:#d9bd91">Make yourself at home</div>
+      <h2>Find the piece that feels like you.</h2>
+      <p>Take a look through the collection and choose thoughtfully for your space. If you need product information, our team is here to help.</p>
+      <a class="btn" href="#shop">Explore the shop</a>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Helpful information</div><h2>Frequently asked questions</h2><p>Update these answers to match your real store policies before your website goes live.</p></div>
+        <div class="faq">
+          <details><summary>How can I place an order?</summary><p>Choose a product and use the shopping bag to review your selection. Connect a secure checkout and payment provider before accepting real orders.</p></details>
+          <details><summary>How much does delivery cost?</summary><p>Delivery charges and estimated delivery times depend on the destination and the items ordered. Add your actual shipping rates and delivery policy here.</p></details>
+          <details><summary>Can I return or exchange an item?</summary><p>Please review our return and exchange policy for eligibility, time limits, item condition and the process for requesting a return. Publish your complete policy before taking orders.</p></details>
+          <details><summary>How can I contact Furnilame?</summary><p>Email us at <a href="mailto:YOUR-REAL-EMAIL@example.com">YOUR-REAL-EMAIL@example.com</a> or use the contact details listed below. Replace this sample address with a monitored business email.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="logo" href="#" style="color:#fff">furni<span>lame</span>.</a><p>Furniture and home accents for comfortable, considered everyday living.</p></div>
+        <div class="footer-col"><h4>Explore</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a></div>
+        <div class="footer-col"><h4>Customer care</h4><a href="#faq">FAQs</a><a href="shipping-policy.html">Shipping policy</a><a href="returns-policy.html">Returns & refunds</a><a href="contact.html">Contact us</a></div>
+        <div class="footer-col"><h4>Store information</h4><p>Business name: Furnilame</p><p>Email: YOUR-REAL-EMAIL@example.com</p><p>Business address: ADD YOUR REAL BUSINESS ADDRESS</p><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms & conditions</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Furnilame. All rights reserved.</span><span>Product availability, prices and policies should be checked before ordering.</span></div>
+    </div>
+  </footer>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-shade" onclick="closeCart()"></div>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping bag">
+      <div class="cart-head"><h2>Your shopping bag</h2><button class="cart-close" onclick="closeCart()" aria-label="Close bag">×</button></div>
+      <div class="cart-items" id="cart-items"><p>Your bag is empty.</p></div>
+      <div class="cart-total"><span>Subtotal</span><span id="cart-total">$0.00</span></div>
+      <p class="cart-note">This is a front-end demonstration cart. No payment is collected and no order is submitted. Connect a secure ecommerce checkout before accepting customer payments.</p>
+    </aside>
+  </div>
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+  <script>
+    // DEMO CATALOGUE: Replace these sample products, prices and image URLs with real store data.
+    const products = [
+      {id:1,name:"Linen Lounge Sofa",category:"Furniture",description:"A relaxed silhouette for everyday living.",price:899,image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",tag:"Living room"},
+      {id:2,name:"Oak Accent Chair",category:"Furniture",description:"A warm, versatile accent for your space.",price:349,image:"https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",tag:"Seating"},
+      {id:3,name:"Sculptural Table Lamp",category:"Lighting",description:"Soft light for a calm evening atmosphere.",price:129,image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",tag:"Lighting"},
+      {id:4,name:"Minimal Side Table",category:"Furniture",description:"A practical surface with a simple profile.",price:189,image:"https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=800&q=80",tag:"Occasional"},
+      {id:5,name:"Textured Ceramic Vase",category:"Decor",description:"An understated accent for shelves and tables.",price:48,image:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80",tag:"Home accent"},
+      {id:6,name:"Pendant Light",category:"Lighting",description:"A considered finishing touch for dining spaces.",price:215,image:"https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?auto=format&fit=crop&w=800&q=80",tag:"Lighting"},
+      {id:7,name:"Natural Wood Console",category:"Furniture",description:"Useful storage with a clean, timeless look.",price:429,image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",tag:"Storage"},
+      {id:8,name:"Decorative Cushion",category:"Decor",description:"A soft layer for sofas, chairs and beds.",price:39,image:"https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80",tag:"Soft furnishings"}
+    ];
+    let activeFilter = "All";
+    let cart = [];
+    const money = n => "$" + Number(n).toFixed(2);
+
+    function renderProducts(){
+      const q = document.getElementById("product-search").value.trim().toLowerCase();
+      const list = products.filter(p => (activeFilter==="All" || p.category===activeFilter) && (p.name+" "+p.description+" "+p.category).toLowerCase().includes(q));
+      const grid = document.getElementById("product-grid");
+      if(!list.length){grid.innerHTML='<div class="empty">No products match your search. Try another term.</div>';return;}
+      grid.innerHTML = list.map(p => `
+        <article class="product">
+          <div class="product-image"><img loading="lazy" src="${p.image}" alt="${p.name}"><span class="tag">${p.tag}</span></div>
+          <div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})">Add to bag</button></div></div>
+        </article>`).join("");
+    }
+    function setFilter(filter){
+      activeFilter=filter;
+      document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.trim()===(filter==="All"?"All items":filter)));
+      renderProducts();
+    }
+    function addToCart(id){
+      const p=products.find(x=>x.id===id); if(!p)return;
+      const existing=cart.find(x=>x.id===id);
+      if(existing)existing.qty++;else cart.push({...p,qty:1});
+      updateCart(); showNotice(p.name+" added to your bag.");
+    }
+    function updateCart(){
+      const count=cart.reduce((s,p)=>s+p.qty,0);
+      document.getElementById("cart-count").textContent=count;
+      document.getElementById("cart-items").innerHTML=cart.length?cart.map(p=>`<div class="cart-item"><span>${p.name}<br><small>Qty: ${p.qty}</small></span><b>${money(p.price*p.qty)}</b></div>`).join(""):"<p>Your bag is empty.</p>";
+      document.getElementById("cart-total").textContent=money(cart.reduce((s,p)=>s+p.price*p.qty,0));
+    }
+    function openCart(){document.getElementById("cart-drawer").classList.add("open");document.getElementById("cart-drawer").setAttribute("aria-hidden","false");}
+    function closeCart(){document.getElementById("cart-drawer").classList.remove("open");document.getElementById("cart-drawer").setAttribute("aria-hidden","true");}
+    let noticeTimer;
+    function showNotice(msg){const n=document.getElementById("notice");n.textContent=msg;n.style.display="block";clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.style.display="none",2400);}
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderProducts();
+  </script>
+</body>
+</html>
